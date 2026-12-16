@@ -1,0 +1,36 @@
+{
+  "name": "@ovenindex/mcp",
+  "version": "1.0.0",
+  "description": "Stdio bridge for Ovenindex's public MCP server for Dutch oven prices, specifications, and parts.",
+  "keywords": [
+    "ovenindex",
+    "mcp",
+    "oven",
+    "airfryer",
+    "price-comparison",
+    "netherlands"
+  ],
+  "homepage": "https://ovenindex.nl/developers/mcp",
+  "bugs": {
+    "email": "mail@techbybuild.com"
+  },
+  "author": "Tech by Build (https://techbybuild.com)",
+  "license": "MIT",
+  "bin": {
+    "ovenindex-mcp": "ovenindex-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "ovenindex-mcp.mjs"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/techbybuild/ovenindex-mcp.git",
+    "directory": "mcp"
+  }
+}

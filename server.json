@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.techbybuild/ovenindex-mcp",
+  "title": "Ovenindex — Dutch Oven Prices, Specs & Parts",
+  "description": "Live Dutch oven & airfryer prices (incl. shipping), verified specs, deals, comparisons & parts.",
+  "websiteUrl": "https://ovenindex.nl",
+  "repository": {
+    "url": "https://github.com/techbybuild/ovenindex-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ovenindex.nl/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://ovenindex.nl/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ]
+}
