@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.techbybuild/ovenindex-mcp",
+  "name": "nl.ovenindex/ovenindex",
   "title": "Ovenindex — Dutch Oven Prices, Specs & Parts",
   "description": "Live Dutch oven & airfryer prices (incl. shipping), verified specs, deals, comparisons & parts.",
   "websiteUrl": "https://ovenindex.nl",
