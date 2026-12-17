@@ -1,5 +1,8 @@
 # Ovenindex MCP Server & Public Data
 
+[![techbybuild/ovenindex-mcp MCP server](https://glama.ai/mcp/servers/techbybuild/ovenindex-mcp/badges/score.svg)](https://glama.ai/mcp/servers/techbybuild/ovenindex-mcp)
+[![Ovenindex MCP connector](https://img.shields.io/badge/Glama-MCP%20connector-blue)](https://glama.ai/mcp/connectors/io.github.techbybuild/ovenindex-mcp)
+
 Live Dutch oven price comparison across Dutch web shops — built-in ovens, combi ovens, steam ovens, mini ovens, pizza ovens and airfryers — with daily price history, manufacturer-sourced specs, verified compatible parts and accessories, and daily deals, accessible via a **free, public, read-only remote MCP server** with zero authentication required.
 
 - **Website:** https://ovenindex.nl
